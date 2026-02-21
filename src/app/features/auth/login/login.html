@@ -1,0 +1,26 @@
+<div class="login-wrapper">
+  <div class="login-container">
+
+    <div class="left-section">
+      <h1 class="brand">
+        Comply<span>2</span>Reg
+      </h1>
+      <p class="tagline">Alternative Investment Funds</p>
+    </div>
+
+    <div class="right-section">
+      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+        <input type="email" placeholder="Username" formControlName="username" />
+        <input type="password" placeholder="Password" formControlName="password" />
+
+        <div class="actions">
+          <a href="#">forgot password ?</a>
+          <button type="submit">Login</button>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</div>
